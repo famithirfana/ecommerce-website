@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body { 
+    font-family: Arial, sans-serif;
+    background: #fff6f9;
+    color: #5a3a44;
+    text-align: center ;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #fde2ea;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   
+}
+
+.logo {
+    font-size: 26px;
+   
+}
+
+.menu-btn {
+    font: size 24px;
+    background: none;
+    border:none ;
+    cursor: pointer;
+    color:beige;
+}
+
+.nav a{ 
+    text-decoration: none;
+    color: #5a3a44;
+}
+
+.nav {
+    display: none;
+    flex-direction: column;
+    gap: 10px;
+}
+.hero img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+}
+.hero.text {
+    position: absolute;
+    text-align: center;
+}
+.logo{
+    text-align: center;
+}
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 10px;
+    background: #fff6f9;
+}
+.product img{
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 10px;
+    border-radius: 15px;
+    max-width: 250px;
+}
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(2 , 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+.product button {
+    background: #5a3a44;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.product button:hover {
+    background: #7a4a5a;
+    opacity: 0.9;
+    transform: scale(1.05);
+    transition: all 0.3s ease;
+}
+.footer {
+    background: #fde2ea;
+    padding: 20px;
+    text-align: center;
+    color: #5a3a44;
+}
+.collections-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 200px);
+    gap: 40px;
+    justify-content: center;
+}
+.product-card {
+    transform: translateY(-5px);
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.hero h1 {
+    font-size: 32px;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #777;
+}
+.custom-alert {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #5a3a44;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 5px;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.custom-alert button {
+    background-color: #fde2ea;
+    color: #5a3a44;
+    border: none;
+    padding: 5px 10px;
+    cursor: pointer;
+    margin-left: 20px;
+    border-radius: 3px;
+}
+    

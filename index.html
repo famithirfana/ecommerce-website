@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head> 
+    <meta charset="UFT-8">
+    <meta http-equiv="X-UA-Compatible" content ="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-sacale=1.0">
+    <title>FashiQ swane</title>
+    <link rel="stylesheet" href="style.css"/> 
+</head>
+<body> 
+    
+<header class="header"> 
+    <h1 class="logo">FashiQ Swane</h1>
+    <button class="menu-btn"
+    onclick="togglemenu()"></button>
+    
+
+    <nav id="navMenu" class="nav">
+    <a href="#"> Home</a>
+    <a href="#products"> shop</a>
+    <a href="#cart">cart (<span id="cart-count">0 </span>)</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <img src="images/banner 2.jpg"
+    alt="Pink fashion banner" />
+    <div class = "hero-text">
+<h2>Soft.Elegent.You.</h2>
+<p> Pastel fashion for gentle souls</p>
+    </div>
+</section>
+
+
+<section id="products"
+class="products-collection">
+<h2> Our Collections</h2>
+
+<div class="products-grid">
+    <div class="product">   
+        <img src="images/dress 1.jpg"/>
+        <h3> Pink Dress</h3>
+        <p>₹1499</p>
+        <button class="add-to-cart" data-name="Pink Dress" data-price="1499"> Add to cart</button>
+    </div>
+
+<div class="product"> 
+    <img src="images/dress 2.jpg"/>
+    <h3> Floral Dress</h3>
+    <p> ₹1699</p>
+    <button class="add-to-cart" data-name="Floral Dress" data-price="1699"> Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="images/dress 3.jpg"/>
+    <h3> Office Dress</h3>
+    <p> ₹1799</p>
+    <button class="add-to-cart" data-name="Office Dress" data-price="1799"> Add to cart</button>
+</div>
+
+<div class="product">
+    <img src="images/dress 4.jpg"/>
+    <h3> White Dress</h3>
+    <p> ₹1899</p>
+    <button class="add-to-cart" data-name="White Dress" data-price="1899"> Add to cart</button>
+</div>
+
+<div class="product">
+     <img src="images/shoe 1.jpg" />
+     <h3> Soft Pink Shoes</h3>
+     <p>₹2999</p>
+     <button class="add-to-cart" data-name="Soft Pink Shoes" data-price="2999"> Add to cart</button>
+</div>
+
+
+<div class="product">
+     <img src="images/shoe 3.jpg" />
+     <h3> Butterfly heels</h3>
+     <p>₹1999</p>
+     <button class="add-to-cart" data-name="Butterfly heels" data-price="1999"> Add to cart</button>
+</div>
+
+<div class="product">
+     <img src="images/shoe 2.jpg" />
+     <h3>Pink Bow heels</h3>
+     <p>₹1499</p>
+     <button class="add-to-cart" data-name="Pink Bow heels" data-price="1499"> Add to cart</button>
+</div>
+
+<div class="product">
+     <img src="images/shoe 4.jpg" />
+     <h3> white bow shoes</h3>
+     <p>₹2599</p>
+     <button class="add-to-cart" data-name="White Bow Shoes" data-price="2599"> Add to cart</button>
+</div>
+
+<div class="product">
+     <img src="images/jewel 1.jpg" />
+     <h3> Lovely Chains </h3>
+     <p>₹599</p>
+     <button class="add-to-cart" data-name="Lovely Chains" data-price="599"> Add to cart</button>
+</div>
+
+<div class="product">
+     <img src="images/jewel 2.jpg" />
+     <h3> Layer Chains </h3>
+     <p>₹799</p>
+     <button class="add-to-cart" data-name="Layer Chains" data-price="799"> Add to cart</button>
+</div>
+
+<div class="product">
+     <img src="images/jewel 3.jpg" />
+     <h3> pearl earrings </h3>
+     <p>₹899</p>
+     <button class="add-to-cart" data-name="Pearl Earrings" data-price="899"> Add to cart</button>
+</div>
+    
+<div class="product">
+     <img src="images/jewel 4.jpg" />
+     <h3> Strawberry watch</h3>
+     <p>₹999</p>
+     <button class="add-to-cart" data-name="Strawberry watch" data-price="999"> Add to cart</button>
+
+</div>
+</div>
+</section> 
+
+<div id="customAlert" class="custom-alert">
+    <span id="alertMessage"></span>
+    <button onclick="closeAlert()">Close</button>
+</div>
+    
+   
+<section id="cart" class="cart"> 
+    <h2> Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p> Total: ₹<span id="total">0</span> </p>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
